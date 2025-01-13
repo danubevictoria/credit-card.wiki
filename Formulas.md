@@ -9,6 +9,7 @@ To validate credit card numbers, use the Luhn 10 formula.
 
     b. Sum the partial sums of the even digits to form `s2`.
 4. If `s1 + s2` ends in **zero** then the original number is in the form of a valid credit card number as verified by the Luhn test.
+
 For example, if the trial number is 49927398716:
 
 ```
