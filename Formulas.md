@@ -27,4 +27,4 @@ The even digits:
     2 + 7 + 6 + 4 + 9 = 28 = s2
 ```
 
-`s1 + s2 = 70` which ends in **zero** which means that 49927398716 passes the Luhn test.
+`s1 + s2 = 70`. 70 ends in **zero** which means that 49927398716 passes the Luhn test.
