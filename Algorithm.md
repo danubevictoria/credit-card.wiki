@@ -8,7 +8,8 @@
 4. If s1 + s2 ends in zero then the original number is in the form of a valid credit card number as verified by the Luhn test.
 For example, if the trial number is 49927398716:
 
-```Reverse the digits:
+```
+Reverse the digits:
   61789372994
 Sum the odd digits:
   6 + 7 + 9 + 7 + 9 + 4 = 42 = s1
@@ -19,6 +20,7 @@ The even digits:
   Sum the digits of each multiplication:
     2,  7,  6,  4,  9
   Sum the last:
-    2 + 7 + 6 + 4 + 9 = 28 = s2```
+    2 + 7 + 6 + 4 + 9 = 28 = s2
+```
 
 s1 + s2 = 70 which ends in zero which means that 49927398716 passes the Luhn test
