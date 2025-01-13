@@ -5,7 +5,7 @@ To validate credit card numbers, use the Luhn 10 formula.
 2. Take the first, third, ... and every other odd digit in the reversed digits and sum them to form the partial sum `s1`.
 3. Taking the second, fourth ... and every other even digit in the reversed digits:
 
-    a. Multiply each digit by two and sum the digits if the answer is greater than nine to form partial sums for the even digits .
+    a. Multiply each digit by two and sum the digits if the answer is greater than nine to form partial sums for the even digits.
 
     b. Sum the partial sums of the even digits to form `s2`.
 4. If `s1 + s2` ends in **zero** then the original number is in the form of a valid credit card number as verified by the Luhn test.
