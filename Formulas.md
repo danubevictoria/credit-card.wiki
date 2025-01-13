@@ -7,7 +7,7 @@
     a. Multiply each digit by two and sum the digits if the answer is greater than nine to form partial sums for the even digits 
 
     b. Sum the partial sums of the even digits to form `s2`
-4. If `s1 + s2` ends in zero then the original number is in the form of a valid credit card number as verified by the Luhn test.
+4. If `s1 + s2` ends in **zero **then the original number is in the form of a valid credit card number as verified by the Luhn test.
 For example, if the trial number is 49927398716:
 
 ```
@@ -25,4 +25,4 @@ The even digits:
     2 + 7 + 6 + 4 + 9 = 28 = s2
 ```
 
-`s1 + s2 = 70` which ends in zero which means that 49927398716 passes the Luhn test
+`s1 + s2 = 70` which ends in **zero **which means that 49927398716 passes the Luhn test
