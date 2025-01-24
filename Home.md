@@ -7,5 +7,3 @@ This Wiki includes more information on the features, formulas, and concepts used
 * [Getting Started](https://github.com/danubevictoria/credit-card/wiki/Getting-Started)
 * [Features](https://github.com/danubevictoria/credit-card/wiki/Features)
 * [Formulas](https://github.com/danubevictoria/credit-card/wiki/Formulas)
-
-For more information or support on this program, please contact danubethewriter@gmail.com.
