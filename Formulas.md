@@ -1,4 +1,4 @@
-The Luhn 10 formula is an algorithm used for validating credit card numbers by checking if the sum of the digits is divisible by 10. It is used to distinguish random numbers from valid numbers to screen out invalid numbers quickly before starting a transaction.
+The Luhn 10 formula is an algorithm for validating credit card numbers by checking if the sum of the digits is divisible by 10. It is used to distinguish random numbers from valid numbers to screen out invalid numbers quickly before starting a transaction.
 
 # Luhn 10 formula
 
