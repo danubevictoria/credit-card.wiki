@@ -1,4 +1,4 @@
-Using the [Basic Credit Card Processing program](https://github.com/danubevictoria/credit-card), you can perform the following 3 functions:
+Using the Basic Credit Card Processing program, you can perform the following 3 functions:
 1. Save new user information
 2. Charge a credit card
 3. Credit a credit card
