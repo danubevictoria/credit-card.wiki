@@ -1,7 +1,7 @@
 Using the [basic credit card processing program](https://github.com/danubevictoria/credit-card), you can perform the following 3 functions:
-1. [Save new user information](https://github.com/danubevictoria/credit-card/wiki/Features#save-new-user-information)
-2. [Charge a credit card](https://github.com/danubevictoria/credit-card/wiki/Features#charge-a-credit-card)
-3. [Credit a credit card](https://github.com/danubevictoria/credit-card/wiki/Features#credit-a-credit-card)
+1. Save new user information
+2. Charge a credit card
+3. Credit a credit card
 
 # Implementation
 Before performing any actions on a user or credit card provided, the program first checks that the user's credit card number is valid using the [Luhn Formula](https://github.com/danubevictoria/credit-card/wiki/Formulas#luhn-10-formula).
