@@ -1,6 +1,6 @@
-Running the program runs all test cases for the basic credit card processing program. The result determines if the program is successful at processing credit card transactions or needs work to fix. The result will be:
+Running the program runs all test cases for the basic credit card processing program. The result determines if the program is successful at processing credit card transactions or needs work to fix. Errors will be printed out to help debug any issues on failures. The result will be:
 * **true** when all of the test cases succeed
-* **false** when at least one test case fails, printing out errors when the test case fails to help debug
+* **false** when at least one test case fails
 
 # Prerequisites
 * To run this program, you'll need to have the same versions of [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) installed and set up correctly. 
