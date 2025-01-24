@@ -1,12 +1,12 @@
 Using the Basic Credit Card Processing program, you can perform the following 3 functions:
-1. Save new user information
+1. Save user account information
 2. Charge a credit card
 3. Credit a credit card
 
 # Implementation
 Before performing any actions on a user or credit card provided, the program first checks that the user's credit card number is valid using the [Luhn Formula](https://github.com/danubevictoria/credit-card/wiki/Formulas#luhn-10-formula).
 
-## Save New User Information
+## Save User Account Information
 To save new user information, once the program validates the credit card provided, the program will:
 1. Check if the user already exists in the system. If the user doesn't exist yet, the program will save:
     * user's name
