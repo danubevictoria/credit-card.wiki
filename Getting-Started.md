@@ -1,4 +1,4 @@
-Running the program runs all test cases for the basic credit card processing program. The result determines if the program is successful at processing credit card transactions or needs work to fix. Errors will be printed out to help debug any issues on failures. 
+Running the [basic credit card processing program](https://github.com/danubevictoria/credit-card) runs all test cases. The result determines if the program is successful at processing credit card transactions or needs work to fix. Errors will be printed out to help debug any issues on failures. 
 
 The result of running the program will be:
 * **true** when all of the test cases succeed
