@@ -3,7 +3,7 @@
 * Extract all of the zipped files to a directory. 
 * Open a command prompt.
 
-# Steps
+# Run the program
 1. Navigate to the java files to compile. For example:
    ```
    thinkorview@SonyVaio8 MINGW64 ~/workspace/credit-card/src/main (master)
