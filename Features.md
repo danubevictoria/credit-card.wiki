@@ -3,7 +3,7 @@ Using the [basic credit card processing program](https://github.com/danubevictor
 2. Charge a credit card
 3. Credit a credit card
 
-# Implementation Details
+# Implementation
 Before performing any actions on a user or credit card provided, the program first checks that the user's credit card number is valid using the [Luhn Formula](https://github.com/danubevictoria/credit-card/wiki/Formulas#luhn-10-formula).
 
 ## Save New User Information
