@@ -1,4 +1,4 @@
-Running the test cases for the basic credit card processing program will return:
+Running the program runs the test cases for the basic credit card processing program will return:
 * true when all of the test cases succeed
 * false when at least one test case fails
 * print errors of the cause of a test case failure
