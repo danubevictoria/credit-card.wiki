@@ -1,3 +1,8 @@
+Running the test cases for the basic credit card processing program will return:
+* true when all of the test cases succeed
+* false when at least one test case fails
+* print errors of the cause of a test case failure
+
 # Prerequisites
 * To run this program, you'll need to have the same versions of [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) installed and set up correctly. 
 * Extract all of the zipped files to a directory. 
