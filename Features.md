@@ -17,12 +17,12 @@ To save new user information, once the program validates the credit card provide
 To charge a credit card, once the program validates the credit card provided, the program will:
 1. Add the charged amount to the credit card's current balance.
 2. Update the credit card's current balance to the new balance.
-    > **NOTE**: The charge will not be applied if the new balance goes above the credit card's maximum limit.
+> **NOTE**: The charge will not be applied if the new balance goes above the credit card's maximum limit.
 
 ## Credit a Credit Card
 To credit a credit card, once the program validates the credit card provided, the program will:
 1. Subtract the credited amount from the credit card's current balance.
 2. Update the credit card's current balance to the new balance.
-    > **NOTE**: The credit will be applied even if the new balance is negative. Credit cards are allowed to have negative balances in this program.
+> **NOTE**: The credit will be applied even if the new balance is negative. Credit cards are allowed to have negative balances in this program.
 
 Lastly, these 3 functions uses Java's `synchronized` keyword to prevent race conditions and concurrency issues while performing these transactions which may arise when multiple threads attempt to perform different functions simultaneously on the same credit card. Doing this ensures accuracy in credit card balances and keeping data uncorrupted.
