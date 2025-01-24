@@ -1,4 +1,4 @@
-Running the program runs test cases for the basic credit card processing program. The results determine if the program is successful at processing credit card transactions. The results will be either:
+Running the program runs all test cases for the basic credit card processing program. The result determines if the program is successful at processing credit card transactions or needs work to fix. The result will be either:
 * **true** when all of the test cases succeed
 * **false** along with printed errors when at least one test case fails
 
