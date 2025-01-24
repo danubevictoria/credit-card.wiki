@@ -25,4 +25,4 @@ To credit a credit card, once the program validates the credit card provided, th
 2. Update the credit card's current balance to the new balance.
 > **NOTE**: The credit will be applied even if the new balance is negative. Credit cards are allowed to have negative balances in this program.
 
-Lastly, these 3 functions uses Java's `synchronized` keyword to prevent race conditions and concurrency issues while performing these transactions which may arise when multiple threads attempt to perform different functions simultaneously on the same credit card. Doing this ensures accuracy in credit card balances and keeping data uncorrupted.
+Lastly, these 3 functions use Java's `synchronized` keyword to prevent race conditions and concurrency issues, which could arise if multiple threads attempt to complete the functions simultaneously on the same credit card. Doing this ensures accuracy in credit card balances and keeping data uncorrupted.
